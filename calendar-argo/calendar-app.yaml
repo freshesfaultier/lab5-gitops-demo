@@ -13,7 +13,7 @@ spec:
     path: .
     helm:
       values: |
-        replicaCount: 1
+        replicaCount: 2
         service:
           type: ClusterIP
         mariadb:
